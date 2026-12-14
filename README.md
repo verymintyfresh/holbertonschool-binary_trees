@@ -12,4 +12,5 @@ This directory contains files for the Binary Trees project, as described below.
 | 3-binary\_tree\_delete.c | Deletes a binary tree. |
 | 4-binary\_tree\_is\_leaf.c | Checks if a node is a leaf node. |
 | 5-binary\_tree\_is\_root.c | Checks if a node is a root node. |
+| 6-binary\_tree\_preorder.c | Traverses a binary tree using pre-order. |
 
