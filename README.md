@@ -17,4 +17,5 @@ This directory contains files for the Binary Trees project, as described below.
 | 8-binary\_tree\_postorder.c | Traverses a binary tree using post-order. |
 | 9-binary\_tree\_height.c | Calculates the height of a binary tree. |
 | 10-binary\_tree\_depth.c | Calculates the depth of a node in a tree. |
+| 11-binary\_tree\_size.c | Calculates the number of nodes in a binary tree. |
 
