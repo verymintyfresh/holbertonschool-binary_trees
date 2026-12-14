@@ -14,4 +14,5 @@ This directory contains files for the Binary Trees project, as described below.
 | 5-binary\_tree\_is\_root.c | Checks if a node is a root node. |
 | 6-binary\_tree\_preorder.c | Traverses a binary tree using pre-order. |
 | 7-binary\_tree\_inorder.c | Traverses a binary tree using in-order. |
+| 8-binary\_tree\_postorder.c | Traverses a binary tree using post-order. |
 
