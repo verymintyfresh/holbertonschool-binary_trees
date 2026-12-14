@@ -9,3 +9,4 @@ This directory contains files for the Binary Trees project, as described below.
 | 0-binary\_tree\_node.c | Creates a new binary tree node. |
 | 1-binary\_tree\_insert\_left.c | Inserts a node into a binary tree. |
 | 2-binary\_tree\_insert\_right.c | Inserts a node into a binary tree. |
+| 3-binary\_tree\_delete.c | Deletes a binary tree. |
