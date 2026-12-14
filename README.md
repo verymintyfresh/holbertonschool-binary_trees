@@ -15,4 +15,5 @@ This directory contains files for the Binary Trees project, as described below.
 | 6-binary\_tree\_preorder.c | Traverses a binary tree using pre-order. |
 | 7-binary\_tree\_inorder.c | Traverses a binary tree using in-order. |
 | 8-binary\_tree\_postorder.c | Traverses a binary tree using post-order. |
+| 9-binary\_tree\_height.c | Calculates the height of a binary tree. |
 
