@@ -24,3 +24,4 @@ This directory contains files for the Binary Trees project, as described below.
 | 15-binary\_tree\_is\_full.c | Decides whether a tree is full. |
 | 16-binary\_tree\_is\_perfect.c | Decides whether a tree is perfect. |
 | 17-binary\_tree\_sibling.c | Finds the sibling of a node. |
+| 18-binary\_tree\_uncle.c | Finds the sibling of a node's parent. |
