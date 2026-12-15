@@ -64,12 +64,12 @@ int binary_tree_is_perfect(const binary_tree_t *tree)
 {
 	int left_is_perfect;
 	int right_is_perfect;
-	
+
 	if (!tree)
 		return (0);
 	if (!(tree->left) || !(tree->right))
 		return (0);
-	
+
 	left_is_perfect = (binary_tree_balance(tree->left) == 0 &&
 			   binary_tree_is_full(tree->left));
 
