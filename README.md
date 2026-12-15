@@ -18,4 +18,8 @@ This directory contains files for the Binary Trees project, as described below.
 | 9-binary\_tree\_height.c | Calculates the height of a binary tree. |
 | 10-binary\_tree\_depth.c | Calculates the depth of a node in a tree. |
 | 11-binary\_tree\_size.c | Calculates the number of nodes in a binary tree. |
-
+| 12-binary\_tree\_leaves.c | Counts the number of leaves in a binary tree. |
+| 13-binary\_tree\_nodes.c | Counts the number of non-leaves in a binary tree. |
+| 14-binary\_tree\_balance.c | Calculates the balance factor of a binary tree. |
+| 15-binary\_tree\_is\_full.c | Decides whether a tree is full. |
+| 16-binary\_tree\_is\_perfect.c | Decides whether a tree is perfect. |
